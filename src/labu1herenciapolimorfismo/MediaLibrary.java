@@ -4,9 +4,11 @@
  */
 package labu1herenciapolimorfismo;
 
+import java.util.ArrayList;
+
 /**
  *
- * @author alopezorozco
+ * @author Xavi Alberto
  */
 public class MediaLibrary {
     // TODO 20: Agrega aquí un campo de tipo ArrayList
@@ -14,12 +16,16 @@ public class MediaLibrary {
     // Código a escribir: private ArrayList<Media> medios;
     // Importa el paquete java.util.ArrayList;
     
+    private ArrayList<Media> medios;
   
     // TODO 21: Escribe el constructor de la clase e inicializa
     // el ArrayList creado anteriormente
     // Escribe este código en el constructor: medios = new ArrayList<>();
-    // Nota: el constructor no recibe parámetros
+    // Nota: el constructor no recibe parámetro
 
+    public MediaLibrary() {
+        medios = new ArrayList<>();
+    }
     
     // TODO 22: Ahora crea un método que se llame addLibrary
     // Este método añadira elementos a la librería MediaLibrary
@@ -29,7 +35,10 @@ public class MediaLibrary {
     // para adicionar elementos al ArrayList escribe
     // el nombre del campo de tipo arraylist y usa el método add
     // código dentro del método: medios.add(mediaItem);
-
+    public void addLibrary(Media mediaItem){
+        medios.add(mediaItem);
+    }
+    
     
     // TODO 23: Ahora crearemos un método que nos permita
     // poner en play o reproducción todos nuestros elementos
@@ -48,4 +57,14 @@ public class MediaLibrary {
          }    
        }
     */
+    
+    public void playAllItems(){
+        if (medios.isEmpty()){
+         System.out.println("No hay medios en la lista");
+       }else{
+         for(Media media : medios){
+             media.play();
+         }    
+       }
+    }
 }
