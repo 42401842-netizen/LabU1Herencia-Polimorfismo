@@ -9,7 +9,7 @@ package labu1herenciapolimorfismo;
  * @author xavis
  */
 public class AudioLibro extends Media{
-    //Campo privado sobre la duración
+    //Campo privado sobre la duración en minutos
     private int duracion;
     //Constructor con 3 parámetros
     public AudioLibro(String titulo, String autor, int duracion) {
@@ -28,7 +28,7 @@ public class AudioLibro extends Media{
     //Se sobre escribe el método play
     @Override
     public void play(){
-        System.out.println("Watching " + getTitulo() + " directed by " + getAutor() + ", Duration: " + duracion + " minutes");
+        System.out.println("Listening " + getTitulo() + " directed by " + getAutor() + ", Duration: " + duracion + " minutes");
     }
     
 }
